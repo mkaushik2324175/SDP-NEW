@@ -1,2 +1,0 @@
-# SDP-NEW
-SDP PROJECT
